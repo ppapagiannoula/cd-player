@@ -12,7 +12,3 @@ npm run dev
 ```
 
 Load local MP3 files or direct audio URLs (remote servers must allow CORS). No music files are distributed with this repository. The disc list is open by default.
-
-## Deploy
-
-Push to main and select GitHub Actions under Settings > Pages. The included workflow builds and deploys dist. Vite uses a relative base path.
